@@ -1,16 +1,20 @@
-## Hi there 👋
+## Fares Abbara
+Cybersecurity Graduate | SOC Analyst (Entry-Level)
 
-<!--
-**faresabbara/faresabbara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on blue team operations, detection engineering, and security monitoring.  
+Hands-on experience building a SOC lab using Wazuh, simulating attacks, and analyzing logs.
 
-Here are some ideas to get you started:
+### Skills
+- SIEM: Wazuh
+- Networking: TCP/IP, SMB, RDP
+- Security Monitoring: Log analysis, Event ID 4625
+- Tools: Nmap, Hydra, Wireshark
+- OS: Windows, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Expanding SOC lab with web attack detection (Burp Suite)
+- Preparing for SOC Analyst roles
+
+### Projects
+- Wazuh SOC Lab: Attack simulation & detection
+- TÜBİTAK Senior Project: AI-based document verification system
